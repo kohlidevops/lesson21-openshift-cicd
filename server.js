@@ -5,7 +5,7 @@ const app = express();
 const PORT = process.env.PORT || 8080;
 
 app.get("/", (req, res) => {
-  res.send("Hello from Lesson 21 - OpenShift CI/CD!");
+  res.send("Hello from Lesson 21 - OpenShift CI/CD! - Deployed by Latchu");
 });
 
 app.get("/health", (req, res) => {
